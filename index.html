@@ -1,27 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="./stylesheets/index.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./stylesheets/index.css">
-    <title>STELLA-BOOKSHOP</title>
+    <title>STELLA BOOKSHOP</title>
 </head>
 <body>
-    <section>
-        <nav class="navbar">
-            <div class="logo">STELLA-BOOKSHOP</div>
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Notebooks</a></li>
-                <li><a href="#">Pens</a></li>
-                <li><a href="#">Art Supplies</a></li>
-                <li><a href="#">Office</a></li>
-            </ul>
-            <div class="nav-right">
-                <input type="text" placeholder="Search products...">
-                <button class="cart-btn">Cart 🛒</button>
-            </div>
-        </nav>
-    </section>
+     <!-- Navbar -->
+    <nav class="navbar">
+        <img class="image" src="./images/logo.png" alt="">
+        <div class="logo">STELLA BOOKSHOP</div>
+        <div class="menu-toggle" id="mobile-menu">☰</div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Bundles</a></li>
+        <li><a href="#">Pickup Info</a></li>
+        <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>Affordable & Quality School Bundles</h1>
+        <p>JHS & SHS Students | Saturday Pickup | GH₵5 Deposit Required</p>
+    </div>
+
+    <!-- Bundles -->
+    <div class="bundles">
+        <div class="bundle">
+        <h3>Basic School Bundle</h3>
+        <p>GH₵65 | 5 Books, 2 Pens, 2 Pencils, Eraser & Ruler</p>
+        <button onclick="addToCart('Basic School Bundle',65)">Add to Cart</button>
+        </div>
+        <div class="bundle">
+        <h3>Exam Success Bundle</h3>
+        <p>GH₵75 | 3 Pens, 2 Pencils, Math Set, Calculator & Notebook</p>
+        <button onclick="addToCart('Exam Success Bundle',75)">Add to Cart</button>
+        </div>                      
+    </div>
+
+    <!-- Cart Display -->
+    <div id="cart">
+        Your Cart is Empty
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a class="whatsapp-btn" href="#" id="whatsappBtn" target="_blank">
+        Confirm Order via WhatsApp
+    </a>
+
+    <!-- Countdown -->
+    <div id="countdown">
+    Loading next pickup date...
+    </div>
 </body>
 </html>
